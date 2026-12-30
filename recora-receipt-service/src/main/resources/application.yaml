@@ -1,0 +1,32 @@
+spring:
+  application:
+    name: recora-receipt-service
+
+  profiles:
+    active: ${SPRING_PROFILES_ACTIVE:local}
+
+  main:
+    banner-mode: "off"
+
+logging:
+  level:
+    root: INFO
+    org.springframework: INFO
+    org.hibernate: WARN
+    org.flywaydb: INFO
+
+  structured:
+    format:
+      console: logstash
+    json:
+      rename:
+        level: severity
+        logger_name: logger
+        thread_name: thread
+      exclude:
+        - "@version"
+        - level_value
+      add:
+        application: recora
+        service: ${spring.application.name}
+        environment: ${spring.profiles.active}
