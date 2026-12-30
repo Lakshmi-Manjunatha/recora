@@ -30,3 +30,15 @@ logging:
         application: recora
         service: ${spring.application.name}
         environment: ${spring.profiles.active}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+  endpoint:
+    health:
+      show-details: never
+      probes:
+        enabled: true
