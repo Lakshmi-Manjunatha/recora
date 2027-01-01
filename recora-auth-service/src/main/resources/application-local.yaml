@@ -1,0 +1,19 @@
+server:
+  port: 8081
+
+logging:
+  level:
+    com.recora: DEBUG
+
+management:
+  otlp:
+    metrics:
+      export:
+        enabled: false
+
+  tracing:
+    export:
+      otlp:
+        enabled: false
+    sampling:
+      probability: 1.0

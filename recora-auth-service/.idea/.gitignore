@@ -1,0 +1,37 @@
+### Environment variables and local secrets ###
+.env
+.env.*
+!.env.example
+application-secrets.yml
+application-secrets.yaml
+application-secrets.properties
+application-local-private.yml
+
+### Private keys and keystores ###
+secrets/
+private-keys/
+*.key
+*.p12
+*.jks
+
+### Application logs ###
+logs/
+*.log
+*.log.*
+
+### SonarQube ###
+.sonar/
+.scannerwork/
+sonar-project-local.properties
+
+### Local receipt storage ###
+/uploads/
+/receipt-storage/
+
+### Operating system files ###
+.DS_Store
+Thumbs.db
+
+### Temporary files ###
+*.tmp
+*.swp
