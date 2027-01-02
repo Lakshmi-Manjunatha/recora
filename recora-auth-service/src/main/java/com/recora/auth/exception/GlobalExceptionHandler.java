@@ -16,10 +16,10 @@ public class GlobalExceptionHandler {
     @ExceptionHandler(MethodArgumentNotValidException.class)
     public ResponseEntity<Map<String, String>> handleValidationException(MethodArgumentNotValidException ex) {
         Map<String, String> errorResponse = new HashMap<>();
-        ex.getBindingResult().getAllErrors().forEach(
+        ex.getBindingResult().getFieldErrors().forEach(
                 error -> {
 
-                    String fieldName = ((FieldError )error).getField();
+                    String fieldName = error.getField();
                     String errorMessage =  error.getDefaultMessage();
                     errorResponse.put(fieldName, errorMessage);
                 }

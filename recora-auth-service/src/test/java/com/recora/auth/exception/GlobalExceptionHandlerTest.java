@@ -31,7 +31,7 @@ public class GlobalExceptionHandlerTest {
 
     @Test
     void shouldHandleSingleValidationError() {
-        when(bindingResult.getAllErrors()).thenReturn(List.of(
+        when(bindingResult.getFieldErrors()).thenReturn(List.of(
                 new FieldError("registerUserRequest",
                         "email", "Invalid email address")
         ));
@@ -49,7 +49,7 @@ public class GlobalExceptionHandlerTest {
     @Test
     void shouldHandleMultipleValidationErrors() {
 
-        when(bindingResult.getAllErrors()).thenReturn(List.of(
+        when(bindingResult.getFieldErrors()).thenReturn(List.of(
                 new FieldError("registerUserRequest",
                         "name", "Name is required"),
                 new FieldError("registerUserRequest",
