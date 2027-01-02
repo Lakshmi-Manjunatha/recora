@@ -4,8 +4,8 @@ server:
 spring:
   datasource:
     url: jdbc:postgresql://localhost:5432/recora_auth
-    username:
-    password:
+    username: recora_admin
+    password: recora_local_password
 
 logging:
   level:
