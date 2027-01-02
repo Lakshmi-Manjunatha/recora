@@ -1,6 +1,12 @@
 server:
   port: 8081
 
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/recora_auth
+    username:
+    password:
+
 logging:
   level:
     com.recora: DEBUG
