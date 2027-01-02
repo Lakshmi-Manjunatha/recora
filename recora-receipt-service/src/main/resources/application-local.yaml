@@ -5,6 +5,12 @@ logging:
   level:
     com.recora: DEBUG
 
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/recora_receipt
+    username: recora_admin
+    password: recora_local_password
+
 management:
   otlp:
     metrics:
