@@ -4,3 +4,9 @@ server:
 logging:
   level:
     com.recora: INFO
+
+springdoc:
+  api-docs:
+    enabled: false
+  swagger-ui:
+    enabled: false
